@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T13:57:10.911222+00:00",
+  "updated_at": "2026-11-29T13:59:44.224777+00:00",
   "sources_checked": 8,
   "source_errors": [
     "Notion: HTTP Error 404: Not Found",
@@ -20,7 +20,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/7781659",
       "posted_at": "2026-11-27T10:30:38-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.811727+00:00"
+      "verified_at": "2026-11-29T13:59:43.898444+00:00"
     },
     {
       "id": "twilio-presales-engineer-https-job-boards-greenhouse-io-twilio-jobs-8157509",
@@ -35,7 +35,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8157509",
       "posted_at": "2026-11-27T10:29:31-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.818276+00:00"
+      "verified_at": "2026-11-29T13:59:43.907076+00:00"
     },
     {
       "id": "twilio-devops-engineer-observability-https-job-boards-greenhouse-io-twilio-jobs-8108771",
@@ -50,7 +50,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
       "posted_at": "2026-11-27T10:28:32-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.813070+00:00"
+      "verified_at": "2026-11-29T13:59:43.900107+00:00"
     },
     {
       "id": "twilio-presales-engineer-https-job-boards-greenhouse-io-twilio-jobs-8243073",
@@ -65,7 +65,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8243073",
       "posted_at": "2026-11-27T10:27:55-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.817943+00:00"
+      "verified_at": "2026-11-29T13:59:43.906649+00:00"
     },
     {
       "id": "twilio-staff-software-engineer-l4-https-job-boards-greenhouse-io-twilio-jobs-8240288",
@@ -80,7 +80,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
       "posted_at": "2026-11-27T10:27:52-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.826480+00:00"
+      "verified_at": "2026-11-29T13:59:43.917701+00:00"
     },
     {
       "id": "twilio-executive-assistant-3-https-job-boards-greenhouse-io-twilio-jobs-8281950",
@@ -95,7 +95,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8281950",
       "posted_at": "2026-11-27T10:26:26-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.814066+00:00"
+      "verified_at": "2026-11-29T13:59:43.901436+00:00"
     },
     {
       "id": "twilio-staff-software-engineer-l4-https-job-boards-greenhouse-io-twilio-jobs-8319434",
@@ -110,7 +110,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8319434",
       "posted_at": "2026-11-27T10:25:05-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.826819+00:00"
+      "verified_at": "2026-11-29T13:59:43.918149+00:00"
     },
     {
       "id": "twilio-presales-architect-https-job-boards-greenhouse-io-twilio-jobs-8405829",
@@ -125,7 +125,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
       "posted_at": "2026-11-27T10:25:02-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.817313+00:00"
+      "verified_at": "2026-11-29T13:59:43.905821+00:00"
     },
     {
       "id": "twilio-software-engineer-l2-supernetwork-https-job-boards-greenhouse-io-twilio-jobs-8405809",
@@ -140,7 +140,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405809",
       "posted_at": "2026-11-27T10:24:53-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.824333+00:00"
+      "verified_at": "2026-11-29T13:59:43.914852+00:00"
     },
     {
       "id": "twilio-software-engineer-l2-supernetwork-https-job-boards-greenhouse-io-twilio-jobs-8405807",
@@ -155,7 +155,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
       "posted_at": "2026-11-27T10:24:50-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.824662+00:00"
+      "verified_at": "2026-11-29T13:59:43.915304+00:00"
     },
     {
       "id": "twilio-presales-architect-https-job-boards-greenhouse-io-twilio-jobs-8405801",
@@ -170,7 +170,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
       "posted_at": "2026-11-27T10:24:47-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.817606+00:00"
+      "verified_at": "2026-11-29T13:59:43.906224+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-based-in-sydney-https-boards-greenhouse-io-cloudflare-jobs-8405066-gh-jid-8405066",
@@ -185,7 +185,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8405066?gh_jid=8405066",
       "posted_at": "2026-11-27T00:20:58-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.415278+00:00"
+      "verified_at": "2026-11-29T13:59:43.002879+00:00"
     },
     {
       "id": "cloudflare-contract-negotiator-https-boards-greenhouse-io-cloudflare-jobs-8416739-gh-jid-8416739",
@@ -200,7 +200,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8416739?gh_jid=8416739",
       "posted_at": "2026-11-26T23:54:51-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.274961+00:00"
+      "verified_at": "2026-11-29T13:59:42.819869+00:00"
     },
     {
       "id": "cloudflare-senior-software-engineer-kubernetes-platform-https-boards-greenhouse-io-cloudflare-jobs-8263016-gh-jid-8263016",
@@ -215,7 +215,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8263016?gh_jid=8263016",
       "posted_at": "2026-11-26T15:14:20-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.404563+00:00"
+      "verified_at": "2026-11-29T13:59:42.988675+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-digital-native-https-boards-greenhouse-io-cloudflare-jobs-8044712-gh-jid-8044712",
@@ -230,7 +230,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8044712?gh_jid=8044712",
       "posted_at": "2026-11-26T14:31:21-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.382638+00:00"
+      "verified_at": "2026-11-29T13:59:42.960527+00:00"
     },
     {
       "id": "cloudflare-senior-sales-manager-digital-native-nordics-benelux-https-boards-greenhouse-io-cloudflare-jobs-8411146-gh-jid-8411146",
@@ -245,7 +245,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8411146?gh_jid=8411146",
       "posted_at": "2026-11-26T11:06:45-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.400927+00:00"
+      "verified_at": "2026-11-29T13:59:42.983991+00:00"
     },
     {
       "id": "cloudflare-senior-gcc-government-relations-manager-https-boards-greenhouse-io-cloudflare-jobs-8416549-gh-jid-8416549",
@@ -260,7 +260,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8416549?gh_jid=8416549",
       "posted_at": "2026-11-26T10:58:01-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.363098+00:00"
+      "verified_at": "2026-11-29T13:59:42.934844+00:00"
     },
     {
       "id": "cloudflare-senior-manager-customer-engineering-digital-natives-https-boards-greenhouse-io-cloudflare-jobs-8405433-gh-jid-8405433",
@@ -275,7 +275,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8405433?gh_jid=8405433",
       "posted_at": "2026-11-26T09:50:46-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.376961+00:00"
+      "verified_at": "2026-11-29T13:59:42.953290+00:00"
     },
     {
       "id": "cloudflare-technical-support-engineer-zero-trust-https-boards-greenhouse-io-cloudflare-jobs-8352969-gh-jid-8352969",
@@ -290,7 +290,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8352969?gh_jid=8352969",
       "posted_at": "2026-11-26T09:43:00-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.436617+00:00"
+      "verified_at": "2026-11-29T13:59:43.031181+00:00"
     },
     {
       "id": "cloudflare-strategic-account-director-developer-platform-https-boards-greenhouse-io-cloudflare-jobs-8376042-gh-jid-8376042",
@@ -305,7 +305,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
       "posted_at": "2026-11-26T08:45:44-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.430085+00:00"
+      "verified_at": "2026-11-29T13:59:43.022425+00:00"
     },
     {
       "id": "cloudflare-senior-strategic-account-executive-central-eastern-europe-https-boards-greenhouse-io-cloudflare-jobs-8414218-gh-jid-8414218",
@@ -320,7 +320,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8414218?gh_jid=8414218",
       "posted_at": "2026-11-26T06:20:47-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.408724+00:00"
+      "verified_at": "2026-11-29T13:59:42.994213+00:00"
     },
     {
       "id": "cloudflare-network-operations-engineer-https-boards-greenhouse-io-cloudflare-jobs-8311376-gh-jid-8311376",
@@ -335,7 +335,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8311376?gh_jid=8311376",
       "posted_at": "2026-11-26T03:21:38-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.307881+00:00"
+      "verified_at": "2026-11-29T13:59:42.863349+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-phoenix-https-boards-greenhouse-io-cloudflare-jobs-8211796-gh-jid-8211796",
@@ -350,7 +350,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8211796?gh_jid=8211796",
       "posted_at": "2026-11-25T21:40:30-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.389944+00:00"
+      "verified_at": "2026-11-29T13:59:42.970004+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8417984-gh-jid-8417984",
@@ -365,7 +365,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984",
       "posted_at": "2026-11-25T15:04:57-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.289982+00:00"
+      "verified_at": "2026-11-29T13:59:42.839468+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8417981-gh-jid-8417981",
@@ -380,7 +380,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8417981?gh_jid=8417981",
       "posted_at": "2026-11-25T15:03:54-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.288757+00:00"
+      "verified_at": "2026-11-29T13:59:42.837802+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8417970-gh-jid-8417970",
@@ -395,7 +395,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8417970?gh_jid=8417970",
       "posted_at": "2026-11-25T15:02:35-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.290411+00:00"
+      "verified_at": "2026-11-29T13:59:42.840054+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8417977-gh-jid-8417977",
@@ -410,7 +410,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
       "posted_at": "2026-11-25T15:02:30-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.288307+00:00"
+      "verified_at": "2026-11-29T13:59:42.837209+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8417979-gh-jid-8417979",
@@ -425,7 +425,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8417979?gh_jid=8417979",
       "posted_at": "2026-11-25T15:02:25-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.289138+00:00"
+      "verified_at": "2026-11-29T13:59:42.838329+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8417967-gh-jid-8417967",
@@ -440,7 +440,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
       "posted_at": "2026-11-25T15:02:19-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.289540+00:00"
+      "verified_at": "2026-11-29T13:59:42.838871+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8417964-gh-jid-8417964",
@@ -455,7 +455,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8417964?gh_jid=8417964",
       "posted_at": "2026-11-25T15:02:15-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.287835+00:00"
+      "verified_at": "2026-11-29T13:59:42.836601+00:00"
     },
     {
       "id": "cloudflare-sr-technical-program-manager-https-boards-greenhouse-io-cloudflare-jobs-8248873-gh-jid-8248873",
@@ -470,7 +470,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8248873?gh_jid=8248873",
       "posted_at": "2026-11-25T13:35:19-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.428248+00:00"
+      "verified_at": "2026-11-29T13:59:43.019925+00:00"
     },
     {
       "id": "cloudflare-senior-solutions-engineer-cloudflare-one-sase-sse-brazil-https-boards-greenhouse-io-cloudflare-jobs-8415399-gh-jid-8415399",
@@ -485,7 +485,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8415399?gh_jid=8415399",
       "posted_at": "2026-11-25T11:25:55-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.407813+00:00"
+      "verified_at": "2026-11-29T13:59:42.993007+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-saskatchewan-manitoba-https-boards-greenhouse-io-cloudflare-jobs-8327965-gh-jid-8327965",
@@ -500,7 +500,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8327965?gh_jid=8327965",
       "posted_at": "2026-11-25T10:23:59-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.348788+00:00"
+      "verified_at": "2026-11-29T13:59:42.916258+00:00"
     },
     {
       "id": "cloudflare-senior-manager-customer-engineering-central-eastern-europe-israel-hebrew-speaking-https-boards-greenhouse-io-cloudflare-jobs-8312693-gh-jid-8312693",
@@ -515,7 +515,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8312693?gh_jid=8312693",
       "posted_at": "2026-11-25T09:09:55-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.376400+00:00"
+      "verified_at": "2026-11-29T13:59:42.952538+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-korea-https-boards-greenhouse-io-cloudflare-jobs-8323824-gh-jid-8323824",
@@ -530,7 +530,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8323824?gh_jid=8323824",
       "posted_at": "2026-11-24T22:18:32-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.419036+00:00"
+      "verified_at": "2026-11-29T13:59:43.007666+00:00"
     },
     {
       "id": "cloudflare-customer-engineer-korea-https-boards-greenhouse-io-cloudflare-jobs-8140643-gh-jid-8140643",
@@ -545,7 +545,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8140643?gh_jid=8140643",
       "posted_at": "2026-11-24T19:58:56-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.276945+00:00"
+      "verified_at": "2026-11-29T13:59:42.822521+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-bogot-colombia-https-boards-greenhouse-io-cloudflare-jobs-8174249-gh-jid-8174249",
@@ -560,7 +560,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8174249?gh_jid=8174249",
       "posted_at": "2026-11-24T18:39:25-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.331730+00:00"
+      "verified_at": "2026-11-29T13:59:42.894650+00:00"
     },
     {
       "id": "twilio-tech-lead-sr-principal-engineer-l6-https-job-boards-greenhouse-io-twilio-jobs-7966928",
@@ -575,7 +575,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/7966928",
       "posted_at": "2026-11-24T15:11:33-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.830129+00:00"
+      "verified_at": "2026-11-29T13:59:43.922524+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-new-business-https-boards-greenhouse-io-cloudflare-jobs-8411224-gh-jid-8411224",
@@ -590,7 +590,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8411224?gh_jid=8411224",
       "posted_at": "2026-11-24T13:30:03-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.387191+00:00"
+      "verified_at": "2026-11-29T13:59:42.966351+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-new-business-https-boards-greenhouse-io-cloudflare-jobs-8393538-gh-jid-8393538",
@@ -605,7 +605,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8393538?gh_jid=8393538",
       "posted_at": "2026-11-24T13:29:45-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.372208+00:00"
+      "verified_at": "2026-11-29T13:59:42.947474+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-austin-or-houston-tx-https-boards-greenhouse-io-cloudflare-jobs-8395882-gh-jid-8395882",
@@ -620,7 +620,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8395882?gh_jid=8395882",
       "posted_at": "2026-11-24T12:42:03-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.330788+00:00"
+      "verified_at": "2026-11-29T13:59:42.893343+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-central-eastern-europe-hebrew-speaking-https-boards-greenhouse-io-cloudflare-jobs-8312646-gh-jid-8312646",
@@ -635,7 +635,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8312646?gh_jid=8312646",
       "posted_at": "2026-11-24T12:08:31-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.333405+00:00"
+      "verified_at": "2026-11-29T13:59:42.896685+00:00"
     },
     {
       "id": "cloudflare-oracle-epm-specialist-https-boards-greenhouse-io-cloudflare-jobs-8403410-gh-jid-8403410",
@@ -650,7 +650,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8403410?gh_jid=8403410",
       "posted_at": "2026-11-24T10:54:03-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.309126+00:00"
+      "verified_at": "2026-11-29T13:59:42.865280+00:00"
     },
     {
       "id": "cloudflare-marketing-manager-anz-https-boards-greenhouse-io-cloudflare-jobs-8410750-gh-jid-8410750",
@@ -665,7 +665,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8410750?gh_jid=8410750",
       "posted_at": "2026-11-24T06:00:36-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.301860+00:00"
+      "verified_at": "2026-11-29T13:59:42.855393+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-nashville-https-boards-greenhouse-io-cloudflare-jobs-8402703-gh-jid-8402703",
@@ -680,7 +680,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8402703?gh_jid=8402703",
       "posted_at": "2026-11-23T19:02:28-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.371584+00:00"
+      "verified_at": "2026-11-29T13:59:42.946660+00:00"
     },
     {
       "id": "cloudflare-senior-network-hardware-engineer-https-boards-greenhouse-io-cloudflare-jobs-8147174-gh-jid-8147174",
@@ -695,7 +695,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8147174?gh_jid=8147174",
       "posted_at": "2026-11-23T17:36:11-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.393066+00:00"
+      "verified_at": "2026-11-29T13:59:42.973948+00:00"
     },
     {
       "id": "twilio-strategic-account-executive-4-https-job-boards-greenhouse-io-twilio-jobs-8410798",
@@ -710,7 +710,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8410798",
       "posted_at": "2026-11-23T16:12:02-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.829280+00:00"
+      "verified_at": "2026-11-29T13:59:43.921399+00:00"
     },
     {
       "id": "cloudflare-principal-partner-account-manager-service-provider-emea-https-boards-greenhouse-io-cloudflare-jobs-8161251-gh-jid-8161251",
@@ -725,7 +725,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8161251?gh_jid=8161251",
       "posted_at": "2026-11-23T12:40:53-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.316397+00:00"
+      "verified_at": "2026-11-29T13:59:42.874635+00:00"
     },
     {
       "id": "cloudflare-senior-specialist-solutions-engineer-cloudflare-one-russian-or-hebrew-speaking-https-boards-greenhouse-io-cloudflare-jobs-8264043-gh-jid-8264043",
@@ -740,7 +740,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8264043?gh_jid=8264043",
       "posted_at": "2026-11-23T11:53:23-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.408314+00:00"
+      "verified_at": "2026-11-29T13:59:42.993657+00:00"
     },
     {
       "id": "twilio-strategic-account-executive-4-https-job-boards-greenhouse-io-twilio-jobs-8356811",
@@ -755,7 +755,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8356811",
       "posted_at": "2026-11-23T11:02:13-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.828904+00:00"
+      "verified_at": "2026-11-29T13:59:43.920881+00:00"
     },
     {
       "id": "cloudflare-principal-solutions-architect-apjc-developer-platform-mandarin-speaking-https-boards-greenhouse-io-cloudflare-jobs-8179387-gh-jid-8179387",
@@ -770,7 +770,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8179387?gh_jid=8179387",
       "posted_at": "2026-11-21T22:50:50-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.319086+00:00"
+      "verified_at": "2026-11-29T13:59:42.878078+00:00"
     },
     {
       "id": "cloudflare-senior-platform-engineer-replicate-https-boards-greenhouse-io-cloudflare-jobs-8406944-gh-jid-8406944",
@@ -785,7 +785,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8406944?gh_jid=8406944",
       "posted_at": "2026-11-21T12:47:15-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.394516+00:00"
+      "verified_at": "2026-11-29T13:59:42.975819+00:00"
     },
     {
       "id": "cloudflare-staff-software-engineer-integrated-network-strategy-https-boards-greenhouse-io-cloudflare-jobs-8157281-gh-jid-8157281",
@@ -800,7 +800,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8157281?gh_jid=8157281",
       "posted_at": "2026-11-20T20:11:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.429303+00:00"
+      "verified_at": "2026-11-29T13:59:43.021347+00:00"
     },
     {
       "id": "cloudflare-head-of-startups-developer-gtm-https-boards-greenhouse-io-cloudflare-jobs-8400599-gh-jid-8400599",
@@ -815,7 +815,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8400599?gh_jid=8400599",
       "posted_at": "2026-11-20T19:58:25-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.299124+00:00"
+      "verified_at": "2026-11-29T13:59:42.851559+00:00"
     },
     {
       "id": "cloudflare-head-of-majors-developer-gtm-https-boards-greenhouse-io-cloudflare-jobs-8400689-gh-jid-8400689",
@@ -830,7 +830,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8400689?gh_jid=8400689",
       "posted_at": "2026-11-20T19:44:54-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.298165+00:00"
+      "verified_at": "2026-11-29T13:59:42.850269+00:00"
     },
     {
       "id": "cloudflare-head-of-scale-ups-developer-gtm-https-boards-greenhouse-io-cloudflare-jobs-8400651-gh-jid-8400651",
@@ -845,7 +845,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8400651?gh_jid=8400651",
       "posted_at": "2026-11-20T19:44:45-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.298600+00:00"
+      "verified_at": "2026-11-29T13:59:42.850876+00:00"
     },
     {
       "id": "cloudflare-senior-strategic-account-executive-financials-north-carolina-https-boards-greenhouse-io-cloudflare-jobs-8402860-gh-jid-8402860",
@@ -860,7 +860,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8402860?gh_jid=8402860",
       "posted_at": "2026-11-20T19:26:15-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.409744+00:00"
+      "verified_at": "2026-11-29T13:59:42.995547+00:00"
     },
     {
       "id": "cloudflare-senior-strategic-account-executive-financials-new-york-https-boards-greenhouse-io-cloudflare-jobs-8402822-gh-jid-8402822",
@@ -875,7 +875,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8402822?gh_jid=8402822",
       "posted_at": "2026-11-20T19:22:05-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.409243+00:00"
+      "verified_at": "2026-11-29T13:59:42.994880+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-michigan-https-boards-greenhouse-io-cloudflare-jobs-8404438-gh-jid-8404438",
@@ -890,7 +890,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8404438?gh_jid=8404438",
       "posted_at": "2026-11-20T19:17:14-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.370520+00:00"
+      "verified_at": "2026-11-29T13:59:42.945271+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-atlanta-https-boards-greenhouse-io-cloudflare-jobs-8402761-gh-jid-8402761",
@@ -905,7 +905,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8402761?gh_jid=8402761",
       "posted_at": "2026-11-20T19:14:58-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.366967+00:00"
+      "verified_at": "2026-11-29T13:59:42.940522+00:00"
     },
     {
       "id": "cloudflare-senior-software-engineer-agentic-discovery-https-boards-greenhouse-io-cloudflare-jobs-8262000-gh-jid-8262000",
@@ -920,7 +920,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8262000?gh_jid=8262000",
       "posted_at": "2026-11-20T15:15:04-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.402703+00:00"
+      "verified_at": "2026-11-29T13:59:42.986211+00:00"
     },
     {
       "id": "cloudflare-software-engineer-agentic-discovery-https-boards-greenhouse-io-cloudflare-jobs-8264687-gh-jid-8264687",
@@ -935,7 +935,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8264687?gh_jid=8264687",
       "posted_at": "2026-11-20T15:15:04-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.423929+00:00"
+      "verified_at": "2026-11-29T13:59:43.014035+00:00"
     },
     {
       "id": "cloudflare-sr-procurement-operations-lead-infrastructure-https-boards-greenhouse-io-cloudflare-jobs-8404184-gh-jid-8404184",
@@ -950,7 +950,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8404184?gh_jid=8404184",
       "posted_at": "2026-11-20T14:45:11-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.427556+00:00"
+      "verified_at": "2026-11-29T13:59:43.018990+00:00"
     },
     {
       "id": "twilio-senior-engineer-security-automation-https-job-boards-greenhouse-io-twilio-jobs-8405805",
@@ -965,7 +965,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405805",
       "posted_at": "2026-11-20T14:23:22-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.821543+00:00"
+      "verified_at": "2026-11-29T13:59:43.911285+00:00"
     },
     {
       "id": "twilio-principal-engineer-cloud-security-https-job-boards-greenhouse-io-twilio-jobs-8405813",
@@ -980,7 +980,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405813",
       "posted_at": "2026-11-20T14:22:00-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.818625+00:00"
+      "verified_at": "2026-11-29T13:59:43.907543+00:00"
     },
     {
       "id": "cloudflare-hardware-systems-engineer-https-boards-greenhouse-io-cloudflare-jobs-8325821-gh-jid-8325821",
@@ -995,7 +995,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8325821?gh_jid=8325821",
       "posted_at": "2026-11-20T13:46:39-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.296623+00:00"
+      "verified_at": "2026-11-29T13:59:42.848208+00:00"
     },
     {
       "id": "airtable-senior-solutions-architect-https-job-boards-greenhouse-io-airtable-jobs-8498915002",
@@ -1010,7 +1010,7 @@
       "url": "https://job-boards.greenhouse.io/airtable/jobs/8498915002",
       "posted_at": "2026-11-20T11:59:34-05:00",
       "source_name": "Airtable official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.902323+00:00"
+      "verified_at": "2026-11-29T13:59:43.973333+00:00"
     },
     {
       "id": "twilio-strategic-account-executive-https-job-boards-greenhouse-io-twilio-jobs-8405824",
@@ -1025,7 +1025,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405824",
       "posted_at": "2026-11-20T11:34:15-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.828389+00:00"
+      "verified_at": "2026-11-29T13:59:43.920187+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-bengaluru-https-boards-greenhouse-io-cloudflare-jobs-8391880-gh-jid-8391880",
@@ -1040,7 +1040,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8391880?gh_jid=8391880",
       "posted_at": "2026-11-19T23:47:10-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.416158+00:00"
+      "verified_at": "2026-11-29T13:59:43.003989+00:00"
     },
     {
       "id": "cloudflare-network-deployment-engineer-apjc-https-boards-greenhouse-io-cloudflare-jobs-8088046-gh-jid-8088046",
@@ -1055,7 +1055,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8088046?gh_jid=8088046",
       "posted_at": "2026-11-19T20:36:50-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.306814+00:00"
+      "verified_at": "2026-11-29T13:59:42.861918+00:00"
     },
     {
       "id": "cloudflare-professional-services-consultant-application-security-https-boards-greenhouse-io-cloudflare-jobs-8393924-gh-jid-8393924",
@@ -1070,7 +1070,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8393924?gh_jid=8393924",
       "posted_at": "2026-11-19T17:05:16-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.321269+00:00"
+      "verified_at": "2026-11-29T13:59:42.880958+00:00"
     },
     {
       "id": "cloudflare-commercial-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8392838-gh-jid-8392838",
@@ -1085,7 +1085,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8392838?gh_jid=8392838",
       "posted_at": "2026-11-19T15:18:55-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.274192+00:00"
+      "verified_at": "2026-11-29T13:59:42.818880+00:00"
     },
     {
       "id": "cloudflare-named-account-executive-digital-natives-https-boards-greenhouse-io-cloudflare-jobs-8392916-gh-jid-8392916",
@@ -1100,7 +1100,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8392916?gh_jid=8392916",
       "posted_at": "2026-11-19T15:08:50-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.303070+00:00"
+      "verified_at": "2026-11-29T13:59:42.856925+00:00"
     },
     {
       "id": "cloudflare-senior-network-engineer-https-boards-greenhouse-io-cloudflare-jobs-7992903-gh-jid-7992903",
@@ -1115,7 +1115,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7992903?gh_jid=7992903",
       "posted_at": "2026-11-19T11:23:40-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.392514+00:00"
+      "verified_at": "2026-11-29T13:59:42.973270+00:00"
     },
     {
       "id": "cloudflare-network-deployment-engineer-https-boards-greenhouse-io-cloudflare-jobs-8099671-gh-jid-8099671",
@@ -1130,7 +1130,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8099671?gh_jid=8099671",
       "posted_at": "2026-11-19T11:21:23-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.306368+00:00"
+      "verified_at": "2026-11-29T13:59:42.861184+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-manager-https-boards-greenhouse-io-cloudflare-jobs-8393704-gh-jid-8393704",
@@ -1145,7 +1145,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8393704?gh_jid=8393704",
       "posted_at": "2026-11-19T11:09:02-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.375095+00:00"
+      "verified_at": "2026-11-29T13:59:42.950904+00:00"
     },
     {
       "id": "cloudflare-software-engineer-platforms-productivity-https-boards-greenhouse-io-cloudflare-jobs-8168623-gh-jid-8168623",
@@ -1160,7 +1160,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8168623?gh_jid=8168623",
       "posted_at": "2026-11-19T10:54:50-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.425903+00:00"
+      "verified_at": "2026-11-29T13:59:43.016768+00:00"
     },
     {
       "id": "cloudflare-senior-sales-manager-central-eastern-europe-digital-natives-https-boards-greenhouse-io-cloudflare-jobs-8219962-gh-jid-8219962",
@@ -1175,7 +1175,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8219962?gh_jid=8219962",
       "posted_at": "2026-11-19T04:54:48-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.400087+00:00"
+      "verified_at": "2026-11-29T13:59:42.982888+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-india-https-boards-greenhouse-io-cloudflare-jobs-8326536-gh-jid-8326536",
@@ -1190,7 +1190,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8326536?gh_jid=8326536",
       "posted_at": "2026-11-19T00:17:06-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.417881+00:00"
+      "verified_at": "2026-11-29T13:59:43.006213+00:00"
     },
     {
       "id": "cloudflare-enterprise-architect-toronto-canada-https-boards-greenhouse-io-cloudflare-jobs-8319377-gh-jid-8319377",
@@ -1205,7 +1205,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8319377?gh_jid=8319377",
       "posted_at": "2026-11-18T16:53:11-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.292083+00:00"
+      "verified_at": "2026-11-29T13:59:42.842186+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-vancouver-bc-https-boards-greenhouse-io-cloudflare-jobs-8223736-gh-jid-8223736",
@@ -1220,7 +1220,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8223736?gh_jid=8223736",
       "posted_at": "2026-11-18T14:52:33-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.355950+00:00"
+      "verified_at": "2026-11-29T13:59:42.925558+00:00"
     },
     {
       "id": "cloudflare-senior-product-manager-observability-https-boards-greenhouse-io-cloudflare-jobs-8370842-gh-jid-8370842",
@@ -1235,7 +1235,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8370842?gh_jid=8370842",
       "posted_at": "2026-11-18T14:38:08-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.397351+00:00"
+      "verified_at": "2026-11-29T13:59:42.979505+00:00"
     },
     {
       "id": "cloudflare-hardware-systems-engineer-tooling-https-boards-greenhouse-io-cloudflare-jobs-8370313-gh-jid-8370313",
@@ -1250,7 +1250,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8370313?gh_jid=8370313",
       "posted_at": "2026-11-18T12:27:48-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.297706+00:00"
+      "verified_at": "2026-11-29T13:59:42.849595+00:00"
     },
     {
       "id": "cloudflare-strategic-account-director-developer-platform-https-boards-greenhouse-io-cloudflare-jobs-8375925-gh-jid-8375925",
@@ -1265,7 +1265,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8375925?gh_jid=8375925",
       "posted_at": "2026-11-18T12:27:46-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.429714+00:00"
+      "verified_at": "2026-11-29T13:59:43.021907+00:00"
     },
     {
       "id": "cloudflare-senior-system-engineer-https-boards-greenhouse-io-cloudflare-jobs-8164600-gh-jid-8164600",
@@ -1280,7 +1280,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8164600?gh_jid=8164600",
       "posted_at": "2026-11-18T12:09:53-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.410601+00:00"
+      "verified_at": "2026-11-29T13:59:42.996664+00:00"
     },
     {
       "id": "cloudflare-territory-account-executive-israel-https-boards-greenhouse-io-cloudflare-jobs-8155990-gh-jid-8155990",
@@ -1295,7 +1295,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8155990?gh_jid=8155990",
       "posted_at": "2026-11-18T09:56:57-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.438560+00:00"
+      "verified_at": "2026-11-29T13:59:43.033728+00:00"
     },
     {
       "id": "cloudflare-network-operations-engineer-https-boards-greenhouse-io-cloudflare-jobs-8311366-gh-jid-8311366",
@@ -1310,7 +1310,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8311366?gh_jid=8311366",
       "posted_at": "2026-11-18T09:45:29-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.307441+00:00"
+      "verified_at": "2026-11-29T13:59:42.862750+00:00"
     },
     {
       "id": "cloudflare-customer-engineering-specialist-network-services-https-boards-greenhouse-io-cloudflare-jobs-7525971-gh-jid-7525971",
@@ -1325,7 +1325,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7525971?gh_jid=7525971",
       "posted_at": "2026-11-18T09:22:35-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.276572+00:00"
+      "verified_at": "2026-11-29T13:59:42.822017+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-https-boards-greenhouse-io-cloudflare-jobs-7610071-gh-jid-7610071",
@@ -1340,7 +1340,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7610071?gh_jid=7610071",
       "posted_at": "2026-11-18T07:48:16-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.329652+00:00"
+      "verified_at": "2026-11-29T13:59:42.891890+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-nordics-https-boards-greenhouse-io-cloudflare-jobs-7668318-gh-jid-7668318",
@@ -1355,7 +1355,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7668318?gh_jid=7668318",
       "posted_at": "2026-11-18T05:59:04-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.388225+00:00"
+      "verified_at": "2026-11-29T13:59:42.967738+00:00"
     },
     {
       "id": "cloudflare-technical-support-engineer-zero-trust-https-boards-greenhouse-io-cloudflare-jobs-8229998-gh-jid-8229998",
@@ -1370,7 +1370,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8229998?gh_jid=8229998",
       "posted_at": "2026-11-17T21:26:41-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.435725+00:00"
+      "verified_at": "2026-11-29T13:59:43.030030+00:00"
     },
     {
       "id": "cloudflare-hardware-systems-engineer-ai-hardware-https-boards-greenhouse-io-cloudflare-jobs-8325834-gh-jid-8325834",
@@ -1385,7 +1385,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8325834?gh_jid=8325834",
       "posted_at": "2026-11-17T17:53:32-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.297159+00:00"
+      "verified_at": "2026-11-29T13:59:42.848897+00:00"
     },
     {
       "id": "twilio-senior-account-executive-https-job-boards-greenhouse-io-twilio-jobs-8327434",
@@ -1400,7 +1400,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8327434",
       "posted_at": "2026-11-17T16:23:26-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.820689+00:00"
+      "verified_at": "2026-11-29T13:59:43.910205+00:00"
     },
     {
       "id": "twilio-account-executive-4-https-job-boards-greenhouse-io-twilio-jobs-8249615",
@@ -1415,7 +1415,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8249615",
       "posted_at": "2026-11-17T16:23:25-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.811162+00:00"
+      "verified_at": "2026-11-29T13:59:43.897726+00:00"
     },
     {
       "id": "twilio-senior-manager-customer-success-https-job-boards-greenhouse-io-twilio-jobs-8213826",
@@ -1430,7 +1430,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8213826",
       "posted_at": "2026-11-17T16:23:25-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.822979+00:00"
+      "verified_at": "2026-11-29T13:59:43.913105+00:00"
     },
     {
       "id": "twilio-strategic-account-executive-4-regverts-https-job-boards-greenhouse-io-twilio-jobs-8261705",
@@ -1445,7 +1445,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8261705",
       "posted_at": "2026-11-17T16:23:25-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.829654+00:00"
+      "verified_at": "2026-11-29T13:59:43.921905+00:00"
     },
     {
       "id": "twilio-new-business-account-executive-https-job-boards-greenhouse-io-twilio-jobs-6372770",
@@ -1460,7 +1460,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/6372770",
       "posted_at": "2026-11-17T16:23:23-05:00",
       "source_name": "Twilio official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:07.815749+00:00"
+      "verified_at": "2026-11-29T13:59:43.903533+00:00"
     },
     {
       "id": "figma-technical-program-manager-ai-https-boards-greenhouse-io-figma-jobs-6261622004-gh-jid-6261622004",
@@ -1475,7 +1475,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/6261622004?gh_jid=6261622004",
       "posted_at": "2026-11-17T13:49:54-05:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.609045+00:00"
+      "verified_at": "2026-11-29T13:59:43.136481+00:00"
     },
     {
       "id": "cloudflare-senior-manager-customer-engineering-uki-https-boards-greenhouse-io-cloudflare-jobs-7761342-gh-jid-7761342",
@@ -1490,7 +1490,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7761342?gh_jid=7761342",
       "posted_at": "2026-11-17T13:13:14-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.377508+00:00"
+      "verified_at": "2026-11-29T13:59:42.954034+00:00"
     },
     {
       "id": "cloudflare-sales-manager-iberia-digital-natives-https-boards-greenhouse-io-cloudflare-jobs-8385432-gh-jid-8385432",
@@ -1505,7 +1505,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8385432?gh_jid=8385432",
       "posted_at": "2026-11-17T12:13:47-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.324866+00:00"
+      "verified_at": "2026-11-29T13:59:42.885468+00:00"
     },
     {
       "id": "cloudflare-senior-software-engineer-https-boards-greenhouse-io-cloudflare-jobs-8383586-gh-jid-8383586",
@@ -1520,7 +1520,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8383586?gh_jid=8383586",
       "posted_at": "2026-11-17T10:45:54-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.401761+00:00"
+      "verified_at": "2026-11-29T13:59:42.985073+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-central-eastern-europe-digital-natives-https-boards-greenhouse-io-cloudflare-jobs-7735965-gh-jid-7735965",
@@ -1535,7 +1535,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7735965?gh_jid=7735965",
       "posted_at": "2026-11-17T07:04:13-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.381117+00:00"
+      "verified_at": "2026-11-29T13:59:42.958621+00:00"
     },
     {
       "id": "cloudflare-senior-manager-customer-engineering-https-boards-greenhouse-io-cloudflare-jobs-8370855-gh-jid-8370855",
@@ -1550,7 +1550,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8370855?gh_jid=8370855",
       "posted_at": "2026-11-17T06:19:31-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.375837+00:00"
+      "verified_at": "2026-11-29T13:59:42.951812+00:00"
     },
     {
       "id": "cloudflare-senior-solutions-architect-apjc-developer-platform-india-market-https-boards-greenhouse-io-cloudflare-jobs-8169689-gh-jid-8169689",
@@ -1565,7 +1565,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8169689?gh_jid=8169689",
       "posted_at": "2026-11-17T03:03:05-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.406995+00:00"
+      "verified_at": "2026-11-29T13:59:42.991925+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-toronto-canada-https-boards-greenhouse-io-cloudflare-jobs-8226556-gh-jid-8226556",
@@ -1580,7 +1580,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8226556?gh_jid=8226556",
       "posted_at": "2026-11-16T12:46:38-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.354571+00:00"
+      "verified_at": "2026-11-29T13:59:42.923737+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-toronto-canada-https-boards-greenhouse-io-cloudflare-jobs-8223359-gh-jid-8223359",
@@ -1595,7 +1595,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8223359?gh_jid=8223359",
       "posted_at": "2026-11-16T12:45:36-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.353764+00:00"
+      "verified_at": "2026-11-29T13:59:42.922694+00:00"
     },
     {
       "id": "cloudflare-principal-customer-engineer-toronto-canada-https-boards-greenhouse-io-cloudflare-jobs-8223319-gh-jid-8223319",
@@ -1610,7 +1610,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8223319?gh_jid=8223319",
       "posted_at": "2026-11-16T12:40:00-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.313363+00:00"
+      "verified_at": "2026-11-29T13:59:42.870777+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-calgary-ab-https-boards-greenhouse-io-cloudflare-jobs-7778747-gh-jid-7778747",
@@ -1625,7 +1625,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7778747?gh_jid=7778747",
       "posted_at": "2026-11-16T12:38:51-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.332739+00:00"
+      "verified_at": "2026-11-29T13:59:42.895942+00:00"
     },
     {
       "id": "cloudflare-senior-linux-engineer-https-boards-greenhouse-io-cloudflare-jobs-8368421-gh-jid-8368421",
@@ -1640,7 +1640,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8368421?gh_jid=8368421",
       "posted_at": "2026-11-16T11:40:14-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.364995+00:00"
+      "verified_at": "2026-11-29T13:59:42.937709+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-digital-natives-https-boards-greenhouse-io-cloudflare-jobs-8076958-gh-jid-8076958",
@@ -1655,7 +1655,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8076958?gh_jid=8076958",
       "posted_at": "2026-11-16T08:20:01-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.334461+00:00"
+      "verified_at": "2026-11-29T13:59:42.898076+00:00"
     },
     {
       "id": "cloudflare-data-engineer-https-boards-greenhouse-io-cloudflare-jobs-8055118-gh-jid-8055118",
@@ -1670,7 +1670,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118",
       "posted_at": "2026-11-13T14:33:55-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.281384+00:00"
+      "verified_at": "2026-11-29T13:59:42.828324+00:00"
     },
     {
       "id": "cloudflare-senior-forward-deployed-engineer-https-boards-greenhouse-io-cloudflare-jobs-8385867-gh-jid-8385867",
@@ -1685,7 +1685,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
       "posted_at": "2026-11-13T11:37:06-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.362024+00:00"
+      "verified_at": "2026-11-29T13:59:42.933467+00:00"
     },
     {
       "id": "cloudflare-named-account-executive-thailand-https-boards-greenhouse-io-cloudflare-jobs-8378849-gh-jid-8378849",
@@ -1700,7 +1700,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8378849?gh_jid=8378849",
       "posted_at": "2026-11-13T03:24:32-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.305537+00:00"
+      "verified_at": "2026-11-29T13:59:42.860096+00:00"
     },
     {
       "id": "cloudflare-forward-deployed-engineer-fde-professional-services-https-boards-greenhouse-io-cloudflare-jobs-7572075-gh-jid-7572075",
@@ -1715,7 +1715,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7572075?gh_jid=7572075",
       "posted_at": "2026-11-12T19:47:26-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.294035+00:00"
+      "verified_at": "2026-11-29T13:59:42.844911+00:00"
     },
     {
       "id": "cloudflare-senior-infrastructure-engineer-storage-platform-https-boards-greenhouse-io-cloudflare-jobs-7629805-gh-jid-7629805",
@@ -1730,7 +1730,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7629805?gh_jid=7629805",
       "posted_at": "2026-11-12T15:39:19-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.363946+00:00"
+      "verified_at": "2026-11-29T13:59:42.935897+00:00"
     },
     {
       "id": "cloudflare-senior-manager-field-marketing-https-boards-greenhouse-io-cloudflare-jobs-8304438-gh-jid-8304438",
@@ -1745,7 +1745,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8304438?gh_jid=8304438",
       "posted_at": "2026-11-12T13:07:52-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.378048+00:00"
+      "verified_at": "2026-11-29T13:59:42.954704+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-france-https-boards-greenhouse-io-cloudflare-jobs-7552575-gh-jid-7552575",
@@ -1760,7 +1760,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7552575?gh_jid=7552575",
       "posted_at": "2026-11-12T10:07:20-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.368567+00:00"
+      "verified_at": "2026-11-29T13:59:42.942655+00:00"
     },
     {
       "id": "cloudflare-product-security-engineer-https-boards-greenhouse-io-cloudflare-jobs-8102768-gh-jid-8102768",
@@ -1775,7 +1775,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8102768?gh_jid=8102768",
       "posted_at": "2026-11-12T06:13:28-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.320774+00:00"
+      "verified_at": "2026-11-29T13:59:42.880312+00:00"
     },
     {
       "id": "cloudflare-senior-product-security-engineer-https-boards-greenhouse-io-cloudflare-jobs-8079931-gh-jid-8079931",
@@ -1790,7 +1790,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8079931?gh_jid=8079931",
       "posted_at": "2026-11-12T06:12:24-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.398413+00:00"
+      "verified_at": "2026-11-29T13:59:42.980822+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-thailand-https-boards-greenhouse-io-cloudflare-jobs-8378851-gh-jid-8378851",
@@ -1805,7 +1805,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8378851?gh_jid=8378851",
       "posted_at": "2026-11-12T00:58:21-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.291486+00:00"
+      "verified_at": "2026-11-29T13:59:42.841411+00:00"
     },
     {
       "id": "cloudflare-senior-customer-reliability-engineer-https-boards-greenhouse-io-cloudflare-jobs-8018536-gh-jid-8018536",
@@ -1820,7 +1820,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8018536?gh_jid=8018536",
       "posted_at": "2026-11-11T10:19:43-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.356601+00:00"
+      "verified_at": "2026-11-29T13:59:42.926397+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-kansas-city-https-boards-greenhouse-io-cloudflare-jobs-8373969-gh-jid-8373969",
@@ -1835,7 +1835,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8373969?gh_jid=8373969",
       "posted_at": "2026-11-11T10:03:52-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.418538+00:00"
+      "verified_at": "2026-11-29T13:59:43.007038+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-nebraska-dakota-s-https-boards-greenhouse-io-cloudflare-jobs-8373948-gh-jid-8373948",
@@ -1850,7 +1850,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8373948?gh_jid=8373948",
       "posted_at": "2026-11-11T10:03:34-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.386566+00:00"
+      "verified_at": "2026-11-29T13:59:42.965555+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8358480-gh-jid-8358480",
@@ -1865,7 +1865,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8358480?gh_jid=8358480",
       "posted_at": "2026-11-11T08:25:21-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.414578+00:00"
+      "verified_at": "2026-11-29T13:59:43.002008+00:00"
     },
     {
       "id": "cloudflare-vulnerability-management-engineer-https-boards-greenhouse-io-cloudflare-jobs-7579269-gh-jid-7579269",
@@ -1880,7 +1880,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7579269?gh_jid=7579269",
       "posted_at": "2026-11-11T06:40:48-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.442091+00:00"
+      "verified_at": "2026-11-29T13:59:43.038249+00:00"
     },
     {
       "id": "cloudflare-project-manager-government-projects-team-https-boards-greenhouse-io-cloudflare-jobs-8359292-gh-jid-8359292",
@@ -1895,7 +1895,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8359292?gh_jid=8359292",
       "posted_at": "2026-11-10T17:33:12-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.323156+00:00"
+      "verified_at": "2026-11-29T13:59:42.883306+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-israel-https-boards-greenhouse-io-cloudflare-jobs-7462504-gh-jid-7462504",
@@ -1910,7 +1910,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7462504?gh_jid=7462504",
       "posted_at": "2026-11-10T12:30:50-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.384340+00:00"
+      "verified_at": "2026-11-29T13:59:42.962673+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-majors-ne-https-boards-greenhouse-io-cloudflare-jobs-8357683-gh-jid-8357683",
@@ -1925,7 +1925,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8357683?gh_jid=8357683",
       "posted_at": "2026-11-10T11:22:19-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.338313+00:00"
+      "verified_at": "2026-11-29T13:59:42.903006+00:00"
     },
     {
       "id": "cloudflare-territory-account-executive-https-boards-greenhouse-io-cloudflare-jobs-6528593-gh-jid-6528593",
@@ -1940,7 +1940,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/6528593?gh_jid=6528593",
       "posted_at": "2026-11-10T09:54:24-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.437375+00:00"
+      "verified_at": "2026-11-29T13:59:43.032180+00:00"
     },
     {
       "id": "cloudflare-forward-deployed-engineer-professional-services-https-boards-greenhouse-io-cloudflare-jobs-8043339-gh-jid-8043339",
@@ -1955,7 +1955,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8043339?gh_jid=8043339",
       "posted_at": "2026-11-10T09:50:47-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.294728+00:00"
+      "verified_at": "2026-11-29T13:59:42.845845+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-central-eastern-europe-digital-natives-https-boards-greenhouse-io-cloudflare-jobs-8203740-gh-jid-8203740",
@@ -1970,7 +1970,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8203740?gh_jid=8203740",
       "posted_at": "2026-11-10T08:28:40-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.416883+00:00"
+      "verified_at": "2026-11-29T13:59:43.004919+00:00"
     },
     {
       "id": "cloudflare-territory-account-executive-philippines-https-boards-greenhouse-io-cloudflare-jobs-8329671-gh-jid-8329671",
@@ -1985,7 +1985,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8329671?gh_jid=8329671",
       "posted_at": "2026-11-09T22:52:29-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.439186+00:00"
+      "verified_at": "2026-11-29T13:59:43.034521+00:00"
     },
     {
       "id": "cloudflare-associate-strategic-finance-investor-relations-https-boards-greenhouse-io-cloudflare-jobs-8287256-gh-jid-8287256",
@@ -2000,7 +2000,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8287256?gh_jid=8287256",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.270676+00:00"
+      "verified_at": "2026-11-29T13:59:42.814358+00:00"
     },
     {
       "id": "cloudflare-client-executive-sled-https-boards-greenhouse-io-cloudflare-jobs-8332361-gh-jid-8332361",
@@ -2015,7 +2015,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8332361?gh_jid=8332361",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.273623+00:00"
+      "verified_at": "2026-11-29T13:59:42.818138+00:00"
     },
     {
       "id": "cloudflare-customer-engineer-enterprise-austin-dallas-tx-or-raleigh-nc-https-boards-greenhouse-io-cloudflare-jobs-8329370-gh-jid-8329370",
@@ -2030,7 +2030,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8329370?gh_jid=8329370",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.275839+00:00"
+      "verified_at": "2026-11-29T13:59:42.821006+00:00"
     },
     {
       "id": "cloudflare-customer-reliability-engineer-https-boards-greenhouse-io-cloudflare-jobs-8317751-gh-jid-8317751",
@@ -2045,7 +2045,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8317751?gh_jid=8317751",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.278468+00:00"
+      "verified_at": "2026-11-29T13:59:42.824662+00:00"
     },
     {
       "id": "cloudflare-customer-solutions-strategy-lead-https-boards-greenhouse-io-cloudflare-jobs-8188498-gh-jid-8188498",
@@ -2060,7 +2060,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8188498?gh_jid=8188498",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.279286+00:00"
+      "verified_at": "2026-11-29T13:59:42.825714+00:00"
     },
     {
       "id": "cloudflare-deal-desk-manager-https-boards-greenhouse-io-cloudflare-jobs-8268432-gh-jid-8268432",
@@ -2075,7 +2075,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8268432?gh_jid=8268432",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.282336+00:00"
+      "verified_at": "2026-11-29T13:59:42.829529+00:00"
     },
     {
       "id": "cloudflare-developer-gtm-strategy-manager-technical-programs-https-boards-greenhouse-io-cloudflare-jobs-8191453-gh-jid-8191453",
@@ -2090,7 +2090,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8191453?gh_jid=8191453",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.283192+00:00"
+      "verified_at": "2026-11-29T13:59:42.830627+00:00"
     },
     {
       "id": "cloudflare-digital-natives-account-executive-https-boards-greenhouse-io-cloudflare-jobs-7735836-gh-jid-7735836",
@@ -2105,7 +2105,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7735836?gh_jid=7735836",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.283535+00:00"
+      "verified_at": "2026-11-29T13:59:42.831083+00:00"
     },
     {
       "id": "cloudflare-digital-natives-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8180715-gh-jid-8180715",
@@ -2120,7 +2120,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8180715?gh_jid=8180715",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.283990+00:00"
+      "verified_at": "2026-11-29T13:59:42.831689+00:00"
     },
     {
       "id": "cloudflare-digital-presales-customer-engineer-https-boards-greenhouse-io-cloudflare-jobs-8238758-gh-jid-8238758",
@@ -2135,7 +2135,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8238758?gh_jid=8238758",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.284520+00:00"
+      "verified_at": "2026-11-29T13:59:42.832385+00:00"
     },
     {
       "id": "cloudflare-engineering-manager-data-center-operations-https-boards-greenhouse-io-cloudflare-jobs-8293647-gh-jid-8293647",
@@ -2150,7 +2150,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8293647?gh_jid=8293647",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.286905+00:00"
+      "verified_at": "2026-11-29T13:59:42.835440+00:00"
     },
     {
       "id": "cloudflare-enterprise-account-executive-philippines-https-boards-greenhouse-io-cloudflare-jobs-8332958-gh-jid-8332958",
@@ -2165,7 +2165,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8332958?gh_jid=8332958",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.291026+00:00"
+      "verified_at": "2026-11-29T13:59:42.840817+00:00"
     },
     {
       "id": "cloudflare-enterprise-systems-developer-order-to-cash-https-boards-greenhouse-io-cloudflare-jobs-8224347-gh-jid-8224347",
@@ -2180,7 +2180,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8224347?gh_jid=8224347",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.292587+00:00"
+      "verified_at": "2026-11-29T13:59:42.842848+00:00"
     },
     {
       "id": "cloudflare-forward-deployed-engineer-professional-services-https-boards-greenhouse-io-cloudflare-jobs-8043305-gh-jid-8043305",
@@ -2195,7 +2195,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8043305?gh_jid=8043305",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.294402+00:00"
+      "verified_at": "2026-11-29T13:59:42.845396+00:00"
     },
     {
       "id": "cloudflare-global-vendor-manager-data-center-infrastructure-https-boards-greenhouse-io-cloudflare-jobs-8328089-gh-jid-8328089",
@@ -2210,7 +2210,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8328089?gh_jid=8328089",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.295343+00:00"
+      "verified_at": "2026-11-29T13:59:42.846606+00:00"
     },
     {
       "id": "cloudflare-hardware-systems-engineer-https-boards-greenhouse-io-cloudflare-jobs-8223480-gh-jid-8223480",
@@ -2225,7 +2225,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8223480?gh_jid=8223480",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.296127+00:00"
+      "verified_at": "2026-11-29T13:59:42.847560+00:00"
     },
     {
       "id": "cloudflare-manager-presales-customer-engineering-https-boards-greenhouse-io-cloudflare-jobs-8140704-gh-jid-8140704",
@@ -2240,7 +2240,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8140704?gh_jid=8140704",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.301393+00:00"
+      "verified_at": "2026-11-29T13:59:42.854771+00:00"
     },
     {
       "id": "cloudflare-named-account-executive-fsi-hong-kong-https-boards-greenhouse-io-cloudflare-jobs-7868936-gh-jid-7868936",
@@ -2255,7 +2255,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7868936?gh_jid=7868936",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.303539+00:00"
+      "verified_at": "2026-11-29T13:59:42.857525+00:00"
     },
     {
       "id": "cloudflare-named-account-executive-indonesia-public-sector-https-boards-greenhouse-io-cloudflare-jobs-8332960-gh-jid-8332960",
@@ -2270,7 +2270,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8332960?gh_jid=8332960",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.304012+00:00"
+      "verified_at": "2026-11-29T13:59:42.858127+00:00"
     },
     {
       "id": "cloudflare-named-account-executive-philippines-https-boards-greenhouse-io-cloudflare-jobs-8332956-gh-jid-8332956",
@@ -2285,7 +2285,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8332956?gh_jid=8332956",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.304647+00:00"
+      "verified_at": "2026-11-29T13:59:42.858940+00:00"
     },
     {
       "id": "cloudflare-named-account-executive-public-sector-enterprise-singapore-https-boards-greenhouse-io-cloudflare-jobs-8155946-gh-jid-8155946",
@@ -2300,7 +2300,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8155946?gh_jid=8155946",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.305073+00:00"
+      "verified_at": "2026-11-29T13:59:42.859500+00:00"
     },
     {
       "id": "cloudflare-network-security-engineer-https-boards-greenhouse-io-cloudflare-jobs-8081027-gh-jid-8081027",
@@ -2315,7 +2315,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8081027?gh_jid=8081027",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.308305+00:00"
+      "verified_at": "2026-11-29T13:59:42.864181+00:00"
     },
     {
       "id": "cloudflare-partner-engineer-spain-https-boards-greenhouse-io-cloudflare-jobs-8185854-gh-jid-8185854",
@@ -2330,7 +2330,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8185854?gh_jid=8185854",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.309781+00:00"
+      "verified_at": "2026-11-29T13:59:42.866105+00:00"
     },
     {
       "id": "cloudflare-partner-solutions-architect-service-providers-location-new-york-new-jersey-dallas-denver-or-seattle-https-boards-greenhouse-io-cloudflare-jobs-804982",
@@ -2345,7 +2345,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8049820?gh_jid=8049820",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.310333+00:00"
+      "verified_at": "2026-11-29T13:59:42.866825+00:00"
     },
     {
       "id": "cloudflare-presales-customer-engineer-https-boards-greenhouse-io-cloudflare-jobs-8333371-gh-jid-8333371",
@@ -2360,7 +2360,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8333371?gh_jid=8333371",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.311676+00:00"
+      "verified_at": "2026-11-29T13:59:42.868633+00:00"
     },
     {
       "id": "cloudflare-principal-campaign-manager-https-boards-greenhouse-io-cloudflare-jobs-8227192-gh-jid-8227192",
@@ -2375,7 +2375,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8227192?gh_jid=8227192",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.312205+00:00"
+      "verified_at": "2026-11-29T13:59:42.869288+00:00"
     },
     {
       "id": "cloudflare-principal-customer-engineer-majors-https-boards-greenhouse-io-cloudflare-jobs-7967144-gh-jid-7967144",
@@ -2390,7 +2390,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7967144?gh_jid=7967144",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.312757+00:00"
+      "verified_at": "2026-11-29T13:59:42.869999+00:00"
     },
     {
       "id": "cloudflare-principal-oracle-supply-chain-lead-https-boards-greenhouse-io-cloudflare-jobs-8157770-gh-jid-8157770",
@@ -2405,7 +2405,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8157770?gh_jid=8157770",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.315955+00:00"
+      "verified_at": "2026-11-29T13:59:42.874034+00:00"
     },
     {
       "id": "cloudflare-principal-partner-engineer-anz-https-boards-greenhouse-io-cloudflare-jobs-8225546-gh-jid-8225546",
@@ -2420,7 +2420,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8225546?gh_jid=8225546",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.316801+00:00"
+      "verified_at": "2026-11-29T13:59:42.875179+00:00"
     },
     {
       "id": "cloudflare-principal-partner-engineer-japan-based-in-tokyo-https-boards-greenhouse-io-cloudflare-jobs-8172554-gh-jid-8172554",
@@ -2435,7 +2435,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8172554?gh_jid=8172554",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.317236+00:00"
+      "verified_at": "2026-11-29T13:59:42.875757+00:00"
     },
     {
       "id": "cloudflare-principal-software-engineer-distributed-systems-config-test-deployment-https-boards-greenhouse-io-cloudflare-jobs-8038898-gh-jid-8038898",
@@ -2450,7 +2450,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8038898?gh_jid=8038898",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.317987+00:00"
+      "verified_at": "2026-11-29T13:59:42.876696+00:00"
     },
     {
       "id": "cloudflare-principal-solutions-architect-saarc-https-boards-greenhouse-io-cloudflare-jobs-8219990-gh-jid-8219990",
@@ -2465,7 +2465,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8219990?gh_jid=8219990",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.319480+00:00"
+      "verified_at": "2026-11-29T13:59:42.878604+00:00"
     },
     {
       "id": "cloudflare-project-coordinator-professional-services-https-boards-greenhouse-io-cloudflare-jobs-8331522-gh-jid-8331522",
@@ -2480,7 +2480,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8331522?gh_jid=8331522",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.322640+00:00"
+      "verified_at": "2026-11-29T13:59:42.882633+00:00"
     },
     {
       "id": "cloudflare-rack-integration-operations-engineer-https-boards-greenhouse-io-cloudflare-jobs-8267826-gh-jid-8267826",
@@ -2495,7 +2495,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8267826?gh_jid=8267826",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.323831+00:00"
+      "verified_at": "2026-11-29T13:59:42.884154+00:00"
     },
     {
       "id": "cloudflare-senior-account-executive-digital-native-https-boards-greenhouse-io-cloudflare-jobs-7421848-gh-jid-7421848",
@@ -2510,7 +2510,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7421848?gh_jid=7421848",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.325979+00:00"
+      "verified_at": "2026-11-29T13:59:42.886905+00:00"
     },
     {
       "id": "cloudflare-senior-account-executive-strategic-pursuits-fsi-saarc-based-in-bangalore-https-boards-greenhouse-io-cloudflare-jobs-8222299-gh-jid-8222299",
@@ -2525,7 +2525,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8222299?gh_jid=8222299",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.327321+00:00"
+      "verified_at": "2026-11-29T13:59:42.888840+00:00"
     },
     {
       "id": "cloudflare-senior-certificate-authority-architect-https-boards-greenhouse-io-cloudflare-jobs-8263503-gh-jid-8263503",
@@ -2540,7 +2540,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8263503?gh_jid=8263503",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.328030+00:00"
+      "verified_at": "2026-11-29T13:59:42.889757+00:00"
     },
     {
       "id": "cloudflare-senior-commercial-account-executive-https-boards-greenhouse-io-cloudflare-jobs-7478874-gh-jid-7478874",
@@ -2555,7 +2555,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7478874?gh_jid=7478874",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.328563+00:00"
+      "verified_at": "2026-11-29T13:59:42.890467+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-central-eastern-europe-russian-speaking-https-boards-greenhouse-io-cloudflare-jobs-8312664-gh-jid-8312664",
@@ -2570,7 +2570,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8312664?gh_jid=8312664",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.333965+00:00"
+      "verified_at": "2026-11-29T13:59:42.897413+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-enterprise-ai-bay-area-https-boards-greenhouse-io-cloudflare-jobs-8077614-gh-jid-8077614",
@@ -2585,7 +2585,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8077614?gh_jid=8077614",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.335313+00:00"
+      "verified_at": "2026-11-29T13:59:42.899126+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-enterprise-san-francisco-https-boards-greenhouse-io-cloudflare-jobs-8332012-gh-jid-8332012",
@@ -2600,7 +2600,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8332012?gh_jid=8332012",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.335909+00:00"
+      "verified_at": "2026-11-29T13:59:42.899897+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-hong-kong-pre-sales-https-boards-greenhouse-io-cloudflare-jobs-8097947-gh-jid-8097947",
@@ -2615,7 +2615,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8097947?gh_jid=8097947",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.336282+00:00"
+      "verified_at": "2026-11-29T13:59:42.900399+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-indonesia-https-boards-greenhouse-io-cloudflare-jobs-8239175-gh-jid-8239175",
@@ -2630,7 +2630,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8239175?gh_jid=8239175",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.336797+00:00"
+      "verified_at": "2026-11-29T13:59:42.901072+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-japan-https-boards-greenhouse-io-cloudflare-jobs-8146536-gh-jid-8146536",
@@ -2645,7 +2645,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8146536?gh_jid=8146536",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.337182+00:00"
+      "verified_at": "2026-11-29T13:59:42.901562+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-majors-https-boards-greenhouse-io-cloudflare-jobs-8200786-gh-jid-8200786",
@@ -2660,7 +2660,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8200786?gh_jid=8200786",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.337725+00:00"
+      "verified_at": "2026-11-29T13:59:42.902266+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-majors-ne-https-boards-greenhouse-io-cloudflare-jobs-8300941-gh-jid-8300941",
@@ -2675,7 +2675,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8300941?gh_jid=8300941",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.338868+00:00"
+      "verified_at": "2026-11-29T13:59:42.903754+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-majors-nyc-https-boards-greenhouse-io-cloudflare-jobs-7980647-gh-jid-7980647",
@@ -2690,7 +2690,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7980647?gh_jid=7980647",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.339494+00:00"
+      "verified_at": "2026-11-29T13:59:42.904577+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-majors-pittsburgh-pa-https-boards-greenhouse-io-cloudflare-jobs-8172153-gh-jid-8172153",
@@ -2705,7 +2705,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8172153?gh_jid=8172153",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.340291+00:00"
+      "verified_at": "2026-11-29T13:59:42.905389+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-majors-raleigh-nc-https-boards-greenhouse-io-cloudflare-jobs-7864156-gh-jid-7864156",
@@ -2720,7 +2720,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7864156?gh_jid=7864156",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.340948+00:00"
+      "verified_at": "2026-11-29T13:59:42.906178+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-majors-southwest-https-boards-greenhouse-io-cloudflare-jobs-8172200-gh-jid-8172200",
@@ -2735,7 +2735,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8172200?gh_jid=8172200",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.341579+00:00"
+      "verified_at": "2026-11-29T13:59:42.906976+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-majors-tola-https-boards-greenhouse-io-cloudflare-jobs-8268965-gh-jid-8268965",
@@ -2750,7 +2750,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8268965?gh_jid=8268965",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.342169+00:00"
+      "verified_at": "2026-11-29T13:59:42.907720+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-montreal-qc-https-boards-greenhouse-io-cloudflare-jobs-8335624-gh-jid-8335624",
@@ -2765,7 +2765,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8335624?gh_jid=8335624",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.342917+00:00"
+      "verified_at": "2026-11-29T13:59:42.908677+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-named-cincinnati-oh-https-boards-greenhouse-io-cloudflare-jobs-7954702-gh-jid-7954702",
@@ -2780,7 +2780,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7954702?gh_jid=7954702",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.343530+00:00"
+      "verified_at": "2026-11-29T13:59:42.909471+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-named-la-https-boards-greenhouse-io-cloudflare-jobs-8171942-gh-jid-8171942",
@@ -2795,7 +2795,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8171942?gh_jid=8171942",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.344112+00:00"
+      "verified_at": "2026-11-29T13:59:42.910223+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-named-new-york-city-https-boards-greenhouse-io-cloudflare-jobs-8247433-gh-jid-8247433",
@@ -2810,7 +2810,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8247433?gh_jid=8247433",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.344674+00:00"
+      "verified_at": "2026-11-29T13:59:42.910963+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-named-portland-or-https-boards-greenhouse-io-cloudflare-jobs-8268259-gh-jid-8268259",
@@ -2825,7 +2825,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8268259?gh_jid=8268259",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.345247+00:00"
+      "verified_at": "2026-11-29T13:59:42.911708+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-named-seattle-https-boards-greenhouse-io-cloudflare-jobs-8172023-gh-jid-8172023",
@@ -2840,7 +2840,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8172023?gh_jid=8172023",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.345838+00:00"
+      "verified_at": "2026-11-29T13:59:42.912506+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-public-sector-federal-https-boards-greenhouse-io-cloudflare-jobs-7530475-gh-jid-7530475",
@@ -2855,7 +2855,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7530475?gh_jid=7530475",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.346454+00:00"
+      "verified_at": "2026-11-29T13:59:42.913228+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-public-sector-federal-https-boards-greenhouse-io-cloudflare-jobs-8131833-gh-jid-8131833",
@@ -2870,7 +2870,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.347037+00:00"
+      "verified_at": "2026-11-29T13:59:42.913935+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-santiago-chile-https-boards-greenhouse-io-cloudflare-jobs-8174368-gh-jid-8174368",
@@ -2885,7 +2885,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8174368?gh_jid=8174368",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.347949+00:00"
+      "verified_at": "2026-11-29T13:59:42.915173+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-saudi-arabia-https-boards-greenhouse-io-cloudflare-jobs-8170564-gh-jid-8170564",
@@ -2900,7 +2900,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8170564?gh_jid=8170564",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.349327+00:00"
+      "verified_at": "2026-11-29T13:59:42.916935+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-sled-tx-austin-dallas-or-houston-https-boards-greenhouse-io-cloudflare-jobs-8238015-gh-jid-8238015",
@@ -2915,7 +2915,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8238015?gh_jid=8238015",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.349771+00:00"
+      "verified_at": "2026-11-29T13:59:42.917529+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-start-up-ai-https-boards-greenhouse-io-cloudflare-jobs-8185549-gh-jid-8185549",
@@ -2930,7 +2930,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8185549?gh_jid=8185549",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.350446+00:00"
+      "verified_at": "2026-11-29T13:59:42.918394+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-strategic-pursuits-apac-based-in-india-https-boards-greenhouse-io-cloudflare-jobs-8248554-gh-jid-8248554",
@@ -2945,7 +2945,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8248554?gh_jid=8248554",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.350806+00:00"
+      "verified_at": "2026-11-29T13:59:42.918863+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-strategic-pursuits-apac-based-in-singapore-https-boards-greenhouse-io-cloudflare-jobs-8248543-gh-jid-8248543",
@@ -2960,7 +2960,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8248543?gh_jid=8248543",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.351218+00:00"
+      "verified_at": "2026-11-29T13:59:42.919403+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-strategic-san-francisco-https-boards-greenhouse-io-cloudflare-jobs-8246078-gh-jid-8246078",
@@ -2975,7 +2975,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8246078?gh_jid=8246078",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.351796+00:00"
+      "verified_at": "2026-11-29T13:59:42.920147+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-strategic-seattle-wa-https-boards-greenhouse-io-cloudflare-jobs-8335069-gh-jid-8335069",
@@ -2990,7 +2990,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8335069?gh_jid=8335069",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.352452+00:00"
+      "verified_at": "2026-11-29T13:59:42.920957+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-sub-saharan-africa-https-boards-greenhouse-io-cloudflare-jobs-7698880-gh-jid-7698880",
@@ -3005,7 +3005,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7698880?gh_jid=7698880",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.352987+00:00"
+      "verified_at": "2026-11-29T13:59:42.921660+00:00"
     },
     {
       "id": "cloudflare-senior-customer-engineer-turkey-https-boards-greenhouse-io-cloudflare-jobs-8170534-gh-jid-8170534",
@@ -3020,7 +3020,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8170534?gh_jid=8170534",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.355124+00:00"
+      "verified_at": "2026-11-29T13:59:42.924442+00:00"
     },
     {
       "id": "cloudflare-senior-customer-reliability-engineer-https-boards-greenhouse-io-cloudflare-jobs-8331153-gh-jid-8331153",
@@ -3035,7 +3035,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8331153?gh_jid=8331153",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.357145+00:00"
+      "verified_at": "2026-11-29T13:59:42.927101+00:00"
     },
     {
       "id": "cloudflare-senior-digital-native-account-executive-spain-https-boards-greenhouse-io-cloudflare-jobs-7272028-gh-jid-7272028",
@@ -3050,7 +3050,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7272028?gh_jid=7272028",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.358031+00:00"
+      "verified_at": "2026-11-29T13:59:42.928252+00:00"
     },
     {
       "id": "cloudflare-senior-enterprise-systems-developer-procurement-systems-https-boards-greenhouse-io-cloudflare-jobs-8223672-gh-jid-8223672",
@@ -3065,7 +3065,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8223672?gh_jid=8223672",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.360025+00:00"
+      "verified_at": "2026-11-29T13:59:42.930828+00:00"
     },
     {
       "id": "cloudflare-senior-forward-deployed-engineer-https-boards-greenhouse-io-cloudflare-jobs-8265704-gh-jid-8265704",
@@ -3080,7 +3080,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.360676+00:00"
+      "verified_at": "2026-11-29T13:59:42.931667+00:00"
     },
     {
       "id": "cloudflare-senior-forward-deployed-engineer-https-boards-greenhouse-io-cloudflare-jobs-8173707-gh-jid-8173707",
@@ -3095,7 +3095,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.361132+00:00"
+      "verified_at": "2026-11-29T13:59:42.932289+00:00"
     },
     {
       "id": "cloudflare-senior-forward-deployed-engineer-https-boards-greenhouse-io-cloudflare-jobs-8206674-gh-jid-8206674",
@@ -3110,7 +3110,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8206674?gh_jid=8206674",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.361513+00:00"
+      "verified_at": "2026-11-29T13:59:42.932807+00:00"
     },
     {
       "id": "cloudflare-senior-forward-deployed-infrastructure-engineer-https-boards-greenhouse-io-cloudflare-jobs-8256332-gh-jid-8256332",
@@ -3125,7 +3125,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8256332?gh_jid=8256332",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.362638+00:00"
+      "verified_at": "2026-11-29T13:59:42.934265+00:00"
     },
     {
       "id": "cloudflare-senior-lead-management-specialist-https-boards-greenhouse-io-cloudflare-jobs-8186255-gh-jid-8186255",
@@ -3140,7 +3140,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8186255?gh_jid=8186255",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.364567+00:00"
+      "verified_at": "2026-11-29T13:59:42.936806+00:00"
     },
     {
       "id": "cloudflare-senior-machine-learning-engineer-https-boards-greenhouse-io-cloudflare-jobs-8042034-gh-jid-8042034",
@@ -3155,7 +3155,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8042034?gh_jid=8042034",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.365499+00:00"
+      "verified_at": "2026-11-29T13:59:42.938568+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8173393-gh-jid-8173393",
@@ -3170,7 +3170,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8173393?gh_jid=8173393",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.365990+00:00"
+      "verified_at": "2026-11-29T13:59:42.939235+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-apple-san-francisco-bay-area-https-boards-greenhouse-io-cloudflare-jobs-8274111-gh-jid-8274111",
@@ -3185,7 +3185,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8274111?gh_jid=8274111",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.366463+00:00"
+      "verified_at": "2026-11-29T13:59:42.939855+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-chicago-https-boards-greenhouse-io-cloudflare-jobs-8099002-gh-jid-8099002",
@@ -3200,7 +3200,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8099002?gh_jid=8099002",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.367525+00:00"
+      "verified_at": "2026-11-29T13:59:42.941265+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-dallas-https-boards-greenhouse-io-cloudflare-jobs-8084082-gh-jid-8084082",
@@ -3215,7 +3215,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8084082?gh_jid=8084082",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.368031+00:00"
+      "verified_at": "2026-11-29T13:59:42.941936+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-google-san-francisco-bay-area-https-boards-greenhouse-io-cloudflare-jobs-8241766-gh-jid-8241766",
@@ -3230,7 +3230,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8241766?gh_jid=8241766",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.369046+00:00"
+      "verified_at": "2026-11-29T13:59:42.943289+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-ibm-new-york-https-boards-greenhouse-io-cloudflare-jobs-8233692-gh-jid-8233692",
@@ -3245,7 +3245,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8233692?gh_jid=8233692",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.369562+00:00"
+      "verified_at": "2026-11-29T13:59:42.943981+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-meta-san-francisco-bay-area-https-boards-greenhouse-io-cloudflare-jobs-8274112-gh-jid-8274112",
@@ -3260,7 +3260,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8274112?gh_jid=8274112",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.370030+00:00"
+      "verified_at": "2026-11-29T13:59:42.944600+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-minnesota-https-boards-greenhouse-io-cloudflare-jobs-8239834-gh-jid-8239834",
@@ -3275,7 +3275,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8239834?gh_jid=8239834",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.371081+00:00"
+      "verified_at": "2026-11-29T13:59:42.945997+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-new-york-https-boards-greenhouse-io-cloudflare-jobs-7747326-gh-jid-7747326",
@@ -3290,7 +3290,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7747326?gh_jid=7747326",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.372737+00:00"
+      "verified_at": "2026-11-29T13:59:42.948178+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-phoenix-https-boards-greenhouse-io-cloudflare-jobs-8327958-gh-jid-8327958",
@@ -3305,7 +3305,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8327958?gh_jid=8327958",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.373254+00:00"
+      "verified_at": "2026-11-29T13:59:42.948791+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-toronto-https-boards-greenhouse-io-cloudflare-jobs-7474034-gh-jid-7474034",
@@ -3320,7 +3320,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7474034?gh_jid=7474034",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.373759+00:00"
+      "verified_at": "2026-11-29T13:59:42.949380+00:00"
     },
     {
       "id": "cloudflare-senior-majors-account-executive-wisconsin-https-boards-greenhouse-io-cloudflare-jobs-8239900-gh-jid-8239900",
@@ -3335,7 +3335,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8239900?gh_jid=8239900",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.374311+00:00"
+      "verified_at": "2026-11-29T13:59:42.950014+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-https-boards-greenhouse-io-cloudflare-jobs-8180521-gh-jid-8180521",
@@ -3350,7 +3350,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8180521?gh_jid=8180521",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.378787+00:00"
+      "verified_at": "2026-11-29T13:59:42.955638+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-ankara-public-sector-https-boards-greenhouse-io-cloudflare-jobs-8169785-gh-jid-8169785",
@@ -3365,7 +3365,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8169785?gh_jid=8169785",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.379637+00:00"
+      "verified_at": "2026-11-29T13:59:42.956720+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-bengaluru-https-boards-greenhouse-io-cloudflare-jobs-7405115-gh-jid-7405115",
@@ -3380,7 +3380,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7405115?gh_jid=7405115",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.380005+00:00"
+      "verified_at": "2026-11-29T13:59:42.957178+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-buffalo-https-boards-greenhouse-io-cloudflare-jobs-8201823-gh-jid-8201823",
@@ -3395,7 +3395,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8201823?gh_jid=8201823",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.380594+00:00"
+      "verified_at": "2026-11-29T13:59:42.957945+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-dallas-https-boards-greenhouse-io-cloudflare-jobs-7799240-gh-jid-7799240",
@@ -3410,7 +3410,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7799240?gh_jid=7799240",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.381946+00:00"
+      "verified_at": "2026-11-29T13:59:42.959648+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-federal-government-ottawa-https-boards-greenhouse-io-cloudflare-jobs-8109416-gh-jid-8109416",
@@ -3425,7 +3425,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8109416?gh_jid=8109416",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.383219+00:00"
+      "verified_at": "2026-11-29T13:59:42.961249+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-fedgov-civilian-agencies-canberra-https-boards-greenhouse-io-cloudflare-jobs-8121029-gh-jid-8121029",
@@ -3440,7 +3440,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8121029?gh_jid=8121029",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.383666+00:00"
+      "verified_at": "2026-11-29T13:59:42.961816+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-israel-digital-natives-enterprise-https-boards-greenhouse-io-cloudflare-jobs-8207632-gh-jid-8207632",
@@ -3455,7 +3455,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8207632?gh_jid=8207632",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.384802+00:00"
+      "verified_at": "2026-11-29T13:59:42.963311+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-majors-sydney-https-boards-greenhouse-io-cloudflare-jobs-8121020-gh-jid-8121020",
@@ -3470,7 +3470,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8121020?gh_jid=8121020",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.385363+00:00"
+      "verified_at": "2026-11-29T13:59:42.964030+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-mumbai-https-boards-greenhouse-io-cloudflare-jobs-8127559-gh-jid-8127559",
@@ -3485,7 +3485,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8127559?gh_jid=8127559",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.385913+00:00"
+      "verified_at": "2026-11-29T13:59:42.964726+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-new-york-https-boards-greenhouse-io-cloudflare-jobs-8202120-gh-jid-8202120",
@@ -3500,7 +3500,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8202120?gh_jid=8202120",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.387727+00:00"
+      "verified_at": "2026-11-29T13:59:42.967096+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-northern-emirates-https-boards-greenhouse-io-cloudflare-jobs-8179389-gh-jid-8179389",
@@ -3515,7 +3515,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8179389?gh_jid=8179389",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.388758+00:00"
+      "verified_at": "2026-11-29T13:59:42.968454+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-northern-va-dc-metro-https-boards-greenhouse-io-cloudflare-jobs-8112200-gh-jid-8112200",
@@ -3530,7 +3530,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8112200?gh_jid=8112200",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.389400+00:00"
+      "verified_at": "2026-11-29T13:59:42.969284+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-saudi-arabia-https-boards-greenhouse-io-cloudflare-jobs-8258771-gh-jid-8258771",
@@ -3545,7 +3545,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8258771?gh_jid=8258771",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.390696+00:00"
+      "verified_at": "2026-11-29T13:59:42.970932+00:00"
     },
     {
       "id": "cloudflare-senior-named-account-executive-uae-public-sector-https-boards-greenhouse-io-cloudflare-jobs-8179405-gh-jid-8179405",
@@ -3560,7 +3560,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8179405?gh_jid=8179405",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.391358+00:00"
+      "verified_at": "2026-11-29T13:59:42.971772+00:00"
     },
     {
       "id": "cloudflare-senior-named-customer-engineer-uki-https-boards-greenhouse-io-cloudflare-jobs-7515882-gh-jid-7515882",
@@ -3575,7 +3575,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7515882?gh_jid=7515882",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.391957+00:00"
+      "verified_at": "2026-11-29T13:59:42.972552+00:00"
     },
     {
       "id": "cloudflare-senior-oracle-epm-specialist-https-boards-greenhouse-io-cloudflare-jobs-7978887-gh-jid-7978887",
@@ -3590,7 +3590,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7978887?gh_jid=7978887",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.393538+00:00"
+      "verified_at": "2026-11-29T13:59:42.974557+00:00"
     },
     {
       "id": "cloudflare-senior-oracle-security-and-ai-engineer-https-boards-greenhouse-io-cloudflare-jobs-8221248-gh-jid-8221248",
@@ -3605,7 +3605,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8221248?gh_jid=8221248",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.393948+00:00"
+      "verified_at": "2026-11-29T13:59:42.975074+00:00"
     },
     {
       "id": "cloudflare-senior-presales-customer-engineer-based-in-canberra-https-boards-greenhouse-io-cloudflare-jobs-7956845-gh-jid-7956845",
@@ -3620,7 +3620,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7956845?gh_jid=7956845",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.395092+00:00"
+      "verified_at": "2026-11-29T13:59:42.976549+00:00"
     },
     {
       "id": "cloudflare-senior-product-manager-agentic-search-https-boards-greenhouse-io-cloudflare-jobs-8336559-gh-jid-8336559",
@@ -3635,7 +3635,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8336559?gh_jid=8336559",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.396037+00:00"
+      "verified_at": "2026-11-29T13:59:42.977805+00:00"
     },
     {
       "id": "cloudflare-senior-product-manager-email-security-https-boards-greenhouse-io-cloudflare-jobs-8173954-gh-jid-8173954",
@@ -3650,7 +3650,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8173954?gh_jid=8173954",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.396668+00:00"
+      "verified_at": "2026-11-29T13:59:42.978629+00:00"
     },
     {
       "id": "cloudflare-senior-professional-services-engineer-https-boards-greenhouse-io-cloudflare-jobs-8025521-gh-jid-8025521",
@@ -3665,7 +3665,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8025521?gh_jid=8025521",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.398908+00:00"
+      "verified_at": "2026-11-29T13:59:42.981442+00:00"
     },
     {
       "id": "cloudflare-senior-sales-manager-digital-native-japan-based-in-tokyo-https-boards-greenhouse-io-cloudflare-jobs-7767743-gh-jid-7767743",
@@ -3680,7 +3680,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7767743?gh_jid=7767743",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.400529+00:00"
+      "verified_at": "2026-11-29T13:59:42.983468+00:00"
     },
     {
       "id": "cloudflare-senior-sase-sales-specialist-https-boards-greenhouse-io-cloudflare-jobs-7534033-gh-jid-7534033",
@@ -3695,7 +3695,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7534033?gh_jid=7534033",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.401399+00:00"
+      "verified_at": "2026-11-29T13:59:42.984602+00:00"
     },
     {
       "id": "cloudflare-senior-software-engineer-security-platform-https-boards-greenhouse-io-cloudflare-jobs-8243201-gh-jid-8243201",
@@ -3710,7 +3710,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8243201?gh_jid=8243201",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.405947+00:00"
+      "verified_at": "2026-11-29T13:59:42.990554+00:00"
     },
     {
       "id": "cloudflare-senior-strategic-partnerships-manager-https-boards-greenhouse-io-cloudflare-jobs-8244876-gh-jid-8244876",
@@ -3725,7 +3725,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8244876?gh_jid=8244876",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.410213+00:00"
+      "verified_at": "2026-11-29T13:59:42.996131+00:00"
     },
     {
       "id": "cloudflare-senior-technical-program-manager-https-boards-greenhouse-io-cloudflare-jobs-8255561-gh-jid-8255561",
@@ -3740,7 +3740,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8255561?gh_jid=8255561",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.413838+00:00"
+      "verified_at": "2026-11-29T13:59:43.000991+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-beijing-https-boards-greenhouse-io-cloudflare-jobs-8181043-gh-jid-8181043",
@@ -3755,7 +3755,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8181043?gh_jid=8181043",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.415771+00:00"
+      "verified_at": "2026-11-29T13:59:43.003510+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-north-africa-https-boards-greenhouse-io-cloudflare-jobs-8258919-gh-jid-8258919",
@@ -3770,7 +3770,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8258919?gh_jid=8258919",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.419760+00:00"
+      "verified_at": "2026-11-29T13:59:43.008586+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-oman-https-boards-greenhouse-io-cloudflare-jobs-8179461-gh-jid-8179461",
@@ -3785,7 +3785,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8179461?gh_jid=8179461",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.420474+00:00"
+      "verified_at": "2026-11-29T13:59:43.009488+00:00"
     },
     {
       "id": "cloudflare-senior-territory-account-executive-shanghai-https-boards-greenhouse-io-cloudflare-jobs-8323918-gh-jid-8323918",
@@ -3800,7 +3800,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8323918?gh_jid=8323918",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.421355+00:00"
+      "verified_at": "2026-11-29T13:59:43.010592+00:00"
     },
     {
       "id": "cloudflare-services-sales-manager-professional-services-https-boards-greenhouse-io-cloudflare-jobs-8274879-gh-jid-8274879",
@@ -3815,7 +3815,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8274879?gh_jid=8274879",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.422251+00:00"
+      "verified_at": "2026-11-29T13:59:43.011831+00:00"
     },
     {
       "id": "cloudflare-services-sales-manager-professional-services-https-boards-greenhouse-io-cloudflare-jobs-8274068-gh-jid-8274068",
@@ -3830,7 +3830,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8274068?gh_jid=8274068",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.422741+00:00"
+      "verified_at": "2026-11-29T13:59:43.012512+00:00"
     },
     {
       "id": "cloudflare-services-sales-manager-professional-services-sydney-https-boards-greenhouse-io-cloudflare-jobs-8283875-gh-jid-8283875",
@@ -3845,7 +3845,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8283875?gh_jid=8283875",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.423137+00:00"
+      "verified_at": "2026-11-29T13:59:43.013024+00:00"
     },
     {
       "id": "cloudflare-sr-director-developer-gtm-https-boards-greenhouse-io-cloudflare-jobs-8303150-gh-jid-8303150",
@@ -3860,7 +3860,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8303150?gh_jid=8303150",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.426995+00:00"
+      "verified_at": "2026-11-29T13:59:43.018241+00:00"
     },
     {
       "id": "cloudflare-staff-principal-software-engineer-security-platform-https-boards-greenhouse-io-cloudflare-jobs-7053411-gh-jid-7053411",
@@ -3875,7 +3875,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7053411?gh_jid=7053411",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.428691+00:00"
+      "verified_at": "2026-11-29T13:59:43.020568+00:00"
     },
     {
       "id": "cloudflare-strategy-m-a-lead-https-boards-greenhouse-io-cloudflare-jobs-8188127-gh-jid-8188127",
@@ -3890,7 +3890,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8188127?gh_jid=8188127",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.430765+00:00"
+      "verified_at": "2026-11-29T13:59:43.023294+00:00"
     },
     {
       "id": "cloudflare-supply-chain-program-manager-rack-integration-https-boards-greenhouse-io-cloudflare-jobs-8214726-gh-jid-8214726",
@@ -3905,7 +3905,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8214726?gh_jid=8214726",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.431332+00:00"
+      "verified_at": "2026-11-29T13:59:43.024018+00:00"
     },
     {
       "id": "cloudflare-technical-support-engineer-application-services-https-boards-greenhouse-io-cloudflare-jobs-8229993-gh-jid-8229993",
@@ -3920,7 +3920,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8229993?gh_jid=8229993",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.434917+00:00"
+      "verified_at": "2026-11-29T13:59:43.028941+00:00"
     },
     {
       "id": "cloudflare-technical-support-engineer-zero-trust-https-boards-greenhouse-io-cloudflare-jobs-8329758-gh-jid-8329758",
@@ -3935,7 +3935,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8329758?gh_jid=8329758",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.436183+00:00"
+      "verified_at": "2026-11-29T13:59:43.030609+00:00"
     },
     {
       "id": "cloudflare-territory-account-executive-digital-native-indonesia-https-boards-greenhouse-io-cloudflare-jobs-8168940-gh-jid-8168940",
@@ -3950,7 +3950,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8168940?gh_jid=8168940",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.437990+00:00"
+      "verified_at": "2026-11-29T13:59:43.032984+00:00"
     },
     {
       "id": "cloudflare-territory-account-executive-qatar-https-boards-greenhouse-io-cloudflare-jobs-8045309-gh-jid-8045309",
@@ -3965,7 +3965,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8045309?gh_jid=8045309",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.439718+00:00"
+      "verified_at": "2026-11-29T13:59:43.035222+00:00"
     },
     {
       "id": "cloudflare-territory-account-executive-saudi-arabia-startups-https-boards-greenhouse-io-cloudflare-jobs-7857793-gh-jid-7857793",
@@ -3980,7 +3980,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7857793?gh_jid=7857793",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.440436+00:00"
+      "verified_at": "2026-11-29T13:59:43.036083+00:00"
     },
     {
       "id": "cloudflare-vulnerability-defense-software-engineer-cloudforce-one-https-boards-greenhouse-io-cloudflare-jobs-8245503-gh-jid-8245503",
@@ -3995,7 +3995,7 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8245503?gh_jid=8245503",
       "posted_at": "2026-11-09T19:03:42-05:00",
       "source_name": "Cloudflare official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.441671+00:00"
+      "verified_at": "2026-11-29T13:59:43.037687+00:00"
     },
     {
       "id": "figma-researcher-ai-evaluations-https-boards-greenhouse-io-figma-jobs-6242701004-gh-jid-6242701004",
@@ -4010,7 +4010,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/6242701004?gh_jid=6242701004",
       "posted_at": "2026-11-09T16:53:01-05:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.603473+00:00"
+      "verified_at": "2026-11-29T13:59:43.129325+00:00"
     },
     {
       "id": "figma-ai-applied-scientist-https-boards-greenhouse-io-figma-jobs-5707966004-gh-jid-5707966004",
@@ -4025,7 +4025,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5707966004?gh_jid=5707966004",
       "posted_at": "2026-10-27T13:40:12-04:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.594935+00:00"
+      "verified_at": "2026-11-29T13:59:43.116782+00:00"
     },
     {
       "id": "figma-forward-deployed-engineer-https-boards-greenhouse-io-figma-jobs-6158162004-gh-jid-6158162004",
@@ -4040,7 +4040,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/6158162004?gh_jid=6158162004",
       "posted_at": "2026-10-27T13:40:12-04:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.598764+00:00"
+      "verified_at": "2026-11-29T13:59:43.122554+00:00"
     },
     {
       "id": "figma-software-engineer-ai-platforms-https-boards-greenhouse-io-figma-jobs-5691886004-gh-jid-5691886004",
@@ -4055,7 +4055,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5691886004?gh_jid=5691886004",
       "posted_at": "2026-10-27T13:40:12-04:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.605516+00:00"
+      "verified_at": "2026-11-29T13:59:43.131962+00:00"
     },
     {
       "id": "figma-software-engineer-data-infrastructure-https-boards-greenhouse-io-figma-jobs-5551686004-gh-jid-5551686004",
@@ -4070,7 +4070,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5551686004?gh_jid=5551686004",
       "posted_at": "2026-10-27T13:40:12-04:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.606404+00:00"
+      "verified_at": "2026-11-29T13:59:43.133088+00:00"
     },
     {
       "id": "figma-software-engineer-distributed-systems-https-boards-greenhouse-io-figma-jobs-5552549004-gh-jid-5552549004",
@@ -4085,7 +4085,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5552549004?gh_jid=5552549004",
       "posted_at": "2026-10-27T13:40:12-04:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.606945+00:00"
+      "verified_at": "2026-11-29T13:59:43.133774+00:00"
     },
     {
       "id": "figma-software-engineer-machine-learning-https-boards-greenhouse-io-figma-jobs-5551532004-gh-jid-5551532004",
@@ -4100,7 +4100,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5551532004?gh_jid=5551532004",
       "posted_at": "2026-10-27T13:40:12-04:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.607863+00:00"
+      "verified_at": "2026-11-29T13:59:43.134946+00:00"
     },
     {
       "id": "figma-technical-program-manager-infrastructure-https-boards-greenhouse-io-figma-jobs-6020719004-gh-jid-6020719004",
@@ -4115,7 +4115,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/6020719004?gh_jid=6020719004",
       "posted_at": "2026-10-27T13:40:12-04:00",
       "source_name": "Figma official Greenhouse board",
-      "verified_at": "2026-11-28T13:57:06.609431+00:00"
+      "verified_at": "2026-11-29T13:59:43.136977+00:00"
     }
   ]
 }
